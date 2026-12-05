@@ -7,6 +7,7 @@ services:
     environment:
       DATA_FILE: /data/export.bin
       BLOCK_SIZE: "128"
+      CACHE_LIMIT: "64"
     volumes:
       - nfsdata:/data
     restart: unless-stopped
